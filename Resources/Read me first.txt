@@ -1,0 +1,40 @@
+GIZMO
+
+A notch for your Mac, with live stats, clipboard history and Spotify in it.
+Needs an Apple silicon Mac (M1 or newer) with macOS 15 or newer.
+
+
+INSTALL IT
+
+1. Drag Gizmo onto the Applications folder in this window.
+
+2. Open Gizmo from Applications. macOS will say it couldn't check the app.
+   Click Done, not Move to Trash.
+   This is because Gizmo is homemade and isn't registered with Apple. Only go on
+   if you got it straight from someone you trust.
+
+3. Open System Settings > Privacy & Security, scroll down to Security and click
+   Open Anyway next to Gizmo. Confirm with your password or Touch ID.
+   You only have to do this once.
+
+4. A black notch appears in the middle of the menu bar. Move your mouse onto it
+   and it opens.
+
+
+SET IT UP
+
+- Spotify: open Spotify, click Connect... in Gizmo, then Allow.
+- Clipboard: click Turn on... and set Gizmo to always allow. It then remembers
+  the last 30 things you copied. Nothing is saved to disk, and the list is empty
+  again after a restart.
+- Open at login: System Settings > General > Login Items, click + and pick Gizmo.
+
+
+GOOD TO KNOW
+
+- The eye button hides or shows the numbers in the closed notch.
+- The power button next to it quits Gizmo.
+- You can see the fan speed but not change it. That part hasn't been tested on
+  your Mac model yet.
+- The notch hides while an app is in full screen.
+- To remove Gizmo, quit it and drag it from Applications to the Trash.
